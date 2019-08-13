@@ -1,1 +1,3 @@
-Welcome to the redis_admin wiki!
+Topics:
+
+* [Installation](https://github.com/snip77/redis_admin/wiki/Installation)
