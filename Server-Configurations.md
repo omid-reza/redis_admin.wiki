@@ -9,12 +9,16 @@ After start server and visit first page, you can add server information.
 
 ```yaml
 -
+    name: localhost
     host: 127.0.0.1
     port: 6379
     password: null
     database: 0
 
 ```
+
+Note:
+1. Name is optional and you can put it null in manual set
 
 
   
