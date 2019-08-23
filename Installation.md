@@ -1,7 +1,6 @@
 * ###   Use composer:
-   If you don't have Composer yet, download it following the instructions on http://getcomposer.org
 
-  Then, use the `create-project` command to generate a new application:
+  Use the `create-project` command to generate a new application:
   
  ```console
     composer create-project redis_admin/redis_admin PATH_TO_INSTALL
