@@ -1,4 +1,4 @@
-* ###   Use composer:
+* ###   Use composer create-project :
 
   Use the `create-project` command to generate a new application:
   
@@ -8,7 +8,7 @@
  
  #### Composer will install the redis Console and all its dependencies under the `PATH_TO_INSTALL` directory
 
-* ### install manually
+* ### Clone & install manually
     
    #### clone project from github with this command :
 ```console
