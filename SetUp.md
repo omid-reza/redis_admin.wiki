@@ -1,7 +1,7 @@
 ## SetUp:
   #### use default port:
   Default port for app is `2000`
-  - run this command in main directory
+  - in order to run server you should run below command :
     
 ```php
     php serve
@@ -10,15 +10,15 @@
   - Visit `localhost:2000` in your browser
   
   #### set option port:
-   You can set port like this:
+   In order to run server in another port you have to run server with below command:
 ```php
 php serve PORT_NUMBER
 ``` 
   - Visit `localhost:PORT_NUMBER` in your browser
   
-  For example 
+  For instance 
  
  ```php
 php serve 2010
 ``` 
-  - Visit `localhost:2010` in your browser
+  - visit `localhost:2010` in your browser
