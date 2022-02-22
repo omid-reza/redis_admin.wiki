@@ -1,8 +1,8 @@
 ## Features :
   - see all keys
-  - see record detail
-  - search for match keys
-  - edit keys
-  - delete keys
-  - insert record
+  - see details of record
+  - search for keys
+  - edit a key
+  - delete a key
+  - insert a record
     - set expire time
