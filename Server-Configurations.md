@@ -1,11 +1,11 @@
 # Server Configurations:
 
 * ## UI mode:
-After start server and visit first page, you can add server information.
+When server is running, in the main page you can insert a new server information.
 
 
 * ## manually
-  Go to ```servers.yaml``` in  [config](https://github.com/snip77/redis_admin/tree/master/config) directory and put information in this file like this : 
+  Go to ```servers.yaml``` in  [config](https://github.com/omid-reza/redis_admin/tree/master/config) directory and put information in this file like this : 
 
 ```yaml
 -
@@ -18,7 +18,7 @@ After start server and visit first page, you can add server information.
 ```
 
 Note:
-1. Name is optional and you can put it null in manual set
+1. Name is optional and you can set it null if you are manipulating file manually.
 
 
   
