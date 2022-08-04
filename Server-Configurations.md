@@ -1,11 +1,11 @@
 # Server Configurations:
 
 * ## UI mode:
-When server is running, in the main page you can insert a new server information.
+When server is the running state, in the main page you can insert a new server information via the form.
 
 
 * ## manually
-  Go to ```servers.yaml``` in  [config](https://github.com/omid-reza/redis_admin/tree/master/config) directory and put information in this file like this : 
+  Go to ```servers.yaml``` in [config](https://github.com/omid-reza/redis_admin/tree/master/config) directory and put information in this file like this : 
 
 ```yaml
 -
@@ -18,7 +18,7 @@ When server is running, in the main page you can insert a new server information
 ```
 
 Note:
-1. Name is optional and you can set it null if you are manipulating file manually.
+1. the name is optional and you could set it Null if you do not want to give it a name.
 
 
   
