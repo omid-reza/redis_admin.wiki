@@ -6,15 +6,15 @@
     composer create-project redis_admin/redis_admin PATH_TO_INSTALL
  ```
  
- #### Composer will install the redis Console and all dependencies under the `PATH_TO_INSTALL` directory.
+ #### Composer will install the redis console and all dependencies under the `PATH_TO_INSTALL` directory.
 
 * ### Clone & install manually
     
-   #### clone project from github with below command :
+   #### clone the project from GitHub with below command :
 ```console
     git clone https://github.com/omid-reza/redis_admin.git
 ```
-   #### Thus, install composer packages with below command:
+   #### Finally, install the composer packages with the below command:
 ```console
     composer install
 ```
